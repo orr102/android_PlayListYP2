@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Playlist maker</string>
+
+    <string name="main_btn_search">Поиск</string>
+    <string name="main_btn_library">Медиатека</string>
+    <string name="main_btn_settings">Настройки</string>
+
+    <string name="settings_header">Настройки</string>
+    <string name="settings_theme_toggle">Тёмная тема</string>
+    <string name="settings_share_btn">Поделиться приложением</string>
+    <string name="settings_support_btn">Написать в поддержку</string>
+    <string name="settings_agreement_btn">Пользовательское соглашение</string>
+    <string name="settings_activity_label">SettingsActivity</string>
+
+    <string name="common_back">Назад</string>
+    <string name="dev_group">ИВТ-222</string>
+    <string name="dev_email">solncev.nikita@gmail.com</string>
+    <string name="email_subject">Сообщение разработчикам</string>
+    <string name="email_body">Работает</string>
+    <string name="agreement_link">https://vivt.ru</string>
+
+    <string name="search_header">Поиск</string>
+    <string name="search_edit_text_hint">Поиск</string>
+    <string name="search_clear_btn_text">Очистить</string>
+    <string name="search_placeholder_text">Заглушка</string>
+    <string name="search_clear_desc">Очистить поиск</string>
+    <string name="search_history_header">Вы искали</string>
+    <string name="search_history_clear_btn">Очистить историю</string>
+
+    <string name="search_error_not_found">Ничего не нашлось</string>
+    <string name="search_error_server_title">Проблемы со связью</string>
+    <string name="search_error_server_subtitle">Загрузка не удалась. Проверьте подключение к интернету</string>
+    <string name="search_error_retry_btn">Повторить</string>
+    <string name="search_error_icon_desc">Иконка ошибки</string>
+    <string name="search_empty_icon_desc">Иконка пустого поиска</string>
+
+    <string name="player_playback_time_default">00:00</string>
+    <string name="player_label_duration">Длительность</string>
+    <string name="player_label_album">Альбом</string>
+    <string name="player_label_year">Год</string>
+    <string name="player_label_genre">Жанр</string>
+    <string name="player_label_country">Страна</string>
+    <string name="player_add_to_playlist_btn">Добавить в плейлист</string>
+
+    <string name="playlist_new_btn">Новый плейлист</string>
+    <string name="playlist_create_header">Новый плейлист</string>
+    <string name="playlist_name_hint">Название*</string>
+    <string name="playlist_description_hint">Описание</string>
+    <string name="playlist_create_btn">Создать</string>
+    <string name="library_media_header">Медиатека</string>
+    <string name="library_empty_favorites">Ваша медиатека пуста</string>
+    <string name="library_empty_playlists">Вы не создали\nни одного плейлиста</string>
+</resources>
